@@ -1,0 +1,26 @@
+# Python virtuele omgeving
+.venv/
+venv/
+env/
+
+# Python bytecode / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyCharm / JetBrains
+.idea/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Zip-archieven (de losse CSV's blijven wel meegaan in de repo)
+*.zip
+
+# OS-bestanden
+.DS_Store
+Thumbs.db
+
+# Tijdelijke logbestanden
+_st_out.log
+_st_err.log
